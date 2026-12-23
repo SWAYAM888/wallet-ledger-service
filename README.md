@@ -1,5 +1,7 @@
 # Wallet & Ledger Service
 
+**Live demo:** https://wallet-ledger-service-dgzh.onrender.com/swagger-ui.html (free instance, so the first request may take about a minute to wake up)
+
 A backend service that holds wallets and moves money between them safely. It is built with **Java 21, Spring Boot 3, PostgreSQL and Redis**, and it keeps balances correct under concurrent requests and client retries.
 
 Money is easy to get wrong: two requests can spend the same funds, a retried request can pay twice, and a crash halfway through can leave one side debited and the other not. This project is a small, readable answer to those problems.
