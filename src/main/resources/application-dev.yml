@@ -1,0 +1,7 @@
+# Development profile: also loads demo accounts (see db/seed).
+spring:
+  flyway:
+    locations: classpath:db/migration,classpath:db/seed
+logging:
+  level:
+    com.swayam.wallet: DEBUG
